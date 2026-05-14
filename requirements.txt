@@ -1,0 +1,40 @@
+# ── IMPORTANT ──────────────────────────────────────────────────────
+# Install in a virtual environment to avoid conflicts with crewai:
+#   python -m venv .venv
+#   source .venv/bin/activate        # Mac/Linux
+#   .venv\Scripts\activate           # Windows
+#   pip install -r requirements.txt
+# ───────────────────────────────────────────────────────────────────
+
+# ── Core LangGraph / LangChain ─────────────────────────────────────
+langgraph>=0.2.28
+langchain>=0.3.1
+langchain-community>=0.3.1
+langchain-chroma>=0.1.4
+
+# ── OpenAI — pinned to match crewai if sharing env, free if venv ──
+# In venv (recommended): use latest
+langchain-openai>=0.2.1
+openai>=1.83.0
+
+# ── Document loaders ───────────────────────────────────────────────
+pypdf>=4.3.1
+python-docx>=1.1.2
+
+# ── Vector store — pin to 1.1.x to match crewai requirement ───────
+chromadb~=1.1.0
+
+# ── LLM observability ──────────────────────────────────────────────
+langsmith>=0.1.129
+
+# ── API backend ────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn>=0.30.6
+python-multipart>=0.0.9
+
+# ── UI ─────────────────────────────────────────────────────────────
+streamlit>=1.38.0
+
+# ── Utils ──────────────────────────────────────────────────────────
+python-dotenv>=1.0.1
+pydantic>=2.9.2
